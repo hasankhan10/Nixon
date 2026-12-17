@@ -1,0 +1,16 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nyxon-gold" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCE38A" />
+      <stop offset="50%" stop-color="#E5B84B" />
+      <stop offset="100%" stop-color="#B8861B" />
+    </linearGradient>
+    <linearGradient id="nyxon-obsidian" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181D" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+  </defs>
+  <path d="M12 2.5H28L37.5 12V28L28 37.5H12L2.5 28V12L12 2.5Z" fill="url(#nyxon-obsidian)" stroke="url(#nyxon-gold)" stroke-width="2" />
+  <path d="M12 29V11H16.2L23.8 22.4V11H28V29H23.8L16.2 17.6V29H12Z" fill="url(#nyxon-gold)" />
+  <path d="M20 17.2L22.2 20L20 22.8L17.8 20L20 17.2Z" fill="#09090B" />
+</svg>
